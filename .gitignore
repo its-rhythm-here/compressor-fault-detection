@@ -1,0 +1,37 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.cache/
+*.log
+.DS_Store
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+secrets/
+credentials.json
+
+# Private data and course materials
+data/
+*.zip
+*.tar.gz
+*.pdf
+*.pptx
+*.docx
+Air_dataset/
+dataset/
+*.dat
+*.csv
+
+# Extracted feature arrays and saved estimators
+*.npy
+*.npz
+*.pkl
+*.joblib
